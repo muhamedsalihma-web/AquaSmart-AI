@@ -1,0 +1,5 @@
+{
+  "name": "AquaSmart AI",
+  "description": "AI-powered irrigation optimization platform using real-time sensor data and predictive analytics.",
+  "requestFramePermissions": ["geolocation"]
+}
